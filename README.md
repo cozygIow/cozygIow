@@ -8,7 +8,9 @@
 
 
 <details>
-  <summary>kins </summary></summary> <img width="20" height="20" alt="1875" src="https://github.com/user-attachments/assets/829572e4-1b43-48e4-bbdd-22b4acb32bd0" />
+
+  <summary>kins <img width="20" height="20" alt="1875" src="https://github.com/user-attachments/assets/828dfce8-4c9b-4a10-96cd-cc396be95c72" />
+ </summary></summary>
 
   
   autumn blaze (mlp) ♡
@@ -23,5 +25,5 @@
 
 
 
-
+WIP !!
 
